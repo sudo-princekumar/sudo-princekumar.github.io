@@ -29,3 +29,14 @@
 .article-link{display:inline-block;margin:0 18px}
 @media(max-width:900px){.agentic-flow{grid-template-columns:1fr 1fr;gap:15px}.agentic-flow>span{display:none}}
 @media(max-width:600px){.portrait-wrap{top:0;right:8px;width:94px;height:117px}.profile-photo{height:86px}.portrait-caption{font-size:5px}.scenario-grid{grid-template-columns:1fr}.agentic-flow{grid-template-columns:1fr}.agentic-flow>div{padding:8px 0;border-bottom:1px solid var(--line)}.agentic-flow>div:last-of-type{border:0}.agentic-section .split-heading{gap:10px}}
+
+/* Profile portrait: keep the real photo visible in the hero composition */
+.portrait-wrap{position:absolute;z-index:3;top:0;right:42px;width:224px;height:244px;border:1px solid #a9c0ed66;border-radius:20px;overflow:hidden;background:#152238;box-shadow:0 24px 65px #0009,0 0 38px #80a6ff22;transform:rotate(2deg)}
+.profile-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:saturate(.94);background:#f4f4f4}
+.portrait-caption{position:absolute;left:0;right:0;bottom:0;padding:9px 10px;background:linear-gradient(transparent,#08101eeF);color:#eaf3ff;font:700 7px var(--display);letter-spacing:1.2px;text-align:center}
+.portrait-wrap:after{content:"";position:absolute;inset:0;border:1px solid #ffffff22;border-radius:19px;pointer-events:none}
+.hero-art .halo{z-index:0}
+.hero-art .glass-card{z-index:4;width:min(330px,82%);margin-top:145px}
+.hero-art .float-tag{z-index:5}
+@media(max-width:760px){.portrait-wrap{right:50%;transform:translateX(50%) rotate(2deg);top:0;width:205px;height:220px}.hero-art .glass-card{margin-top:155px;width:min(310px,84%)}.hero-art{height:410px}}
+@media(max-width:520px){.portrait-wrap{width:188px;height:202px}.hero-art .glass-card{margin-top:140px;width:270px}.hero-art{height:380px}}
