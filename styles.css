@@ -65,3 +65,28 @@
 @media(max-width:1050px){.impact-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:800px){.architecture-grid{grid-template-columns:1fr}.architecture-card>p{min-height:0}}
 @media(max-width:560px){.impact-grid,.journal-results{grid-template-columns:1fr}.arch-spokes{grid-template-columns:repeat(2,minmax(0,1fr))}.journal-related{align-items:flex-start;flex-direction:column}.journal-related>div{margin-right:0}}
+
+/* Readability and responsive refinements */
+.architecture-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.architecture-card{min-width:0;display:flex;flex-direction:column}
+.architecture-card>p{min-height:0;max-width:58ch}
+.arch-diagram{min-width:0;min-height:255px;justify-content:center;padding:18px}
+.arch-node{font-size:11px;line-height:1.45;padding:11px 9px;overflow-wrap:anywhere}
+.arch-connector{font-size:16px;line-height:1.15}
+.arch-spokes{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.architecture-card ul{font-size:11px;line-height:1.75}
+.arch-status{margin-top:auto;padding-top:12px}
+.journal-tools{padding:22px;margin:24px 0 16px}
+.journal-tools>label{font-size:12px}
+.journal-tools input{display:block;width:100%;min-height:48px;padding:13px 15px;font-size:13px;line-height:1.4;border:1px solid #8299c16c;border-radius:9px;background:#0b1525;color:#eaf1ff;appearance:none}
+.journal-tools input::placeholder{color:#8294ad;opacity:1}
+.journal-tools input:focus{outline:2px solid var(--cyan);outline-offset:2px;border-color:var(--cyan)}
+.journal-filters{gap:8px}
+.journal-filters button{min-height:36px;padding:8px 13px;font-size:10px;line-height:1.2}
+.journal-results{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.journal-list-card{min-width:0;display:flex;flex-direction:column}
+.journal-list-card p{min-height:0}
+.journal-list-card>a,.journal-status{margin-top:auto;padding-top:12px}
+.journal-featured[hidden],.journal-list-card[hidden],.journal-empty[hidden]{display:none!important}
+@media(max-width:800px){.architecture-grid{grid-template-columns:1fr}.arch-diagram{min-height:0}}
+@media(max-width:560px){.journal-results{grid-template-columns:1fr}.journal-tools{padding:15px}.journal-filters button{font-size:9px}.arch-spokes{grid-template-columns:repeat(2,minmax(0,1fr))}.arch-node{font-size:10px}}
