@@ -3,6 +3,32 @@ const year=document.getElementById("year");if(year)year.textContent=new Date().g
 function closeMenu(){nav?.classList.remove("open");menuButton?.setAttribute("aria-expanded","false");}
 menuButton?.addEventListener("click",()=>{const open=!nav.classList.contains("open");nav.classList.toggle("open",open);menuButton.setAttribute("aria-expanded",String(open));});
 nav?.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
+
+const journalSearch=document.getElementById("journal-search");
+const journalCards=[...document.querySelectorAll("#journal-results [data-journal-card]")];
+const journalFilters=[...document.querySelectorAll("[data-journal-filter]")];
+const journalEmpty=document.getElementById("journal-empty");
+let activeJournalCategory="all";
+function filterJournal(){
+  const query=(journalSearch?.value||"").toLowerCase().trim();
+  let visible=0;
+  journalCards.forEach(card=>{
+    const categories=(card.dataset.category||"").split(/\\s+/);
+    const haystack=((card.dataset.search||"")+" "+card.textContent).toLowerCase();
+    const matchesCategory=activeJournalCategory==="all"||categories.includes(activeJournalCategory);
+    const matchesQuery=!query||haystack.includes(query);
+    card.hidden=!(matchesCategory&&matchesQuery);
+    if(!card.hidden)visible++;
+  });
+  if(journalEmpty)journalEmpty.hidden=visible>0;
+}
+journalSearch?.addEventListener("input",filterJournal);
+journalFilters.forEach(button=>button.addEventListener("click",()=>{
+  activeJournalCategory=button.dataset.journalFilter;
+  journalFilters.forEach(item=>{const selected=item===button;item.classList.toggle("active",selected);item.setAttribute("aria-pressed",String(selected));});
+  filterJournal();
+}));
+
 const knowledge=[
 {intent:"current role",terms:["kpmg","current role","current company","current job","present role","what does prince do"],answer:"Prince joined KPMG Global Services in August 2026 as a Consultant in Cloud Engineering. His current focus is leading end-to-end Azure engineering across infrastructure and platform capabilities, including architecture, networking, identity, security, governance, automation and operational readiness. His wider professional background includes Azure, AWS, Google Cloud and on-premises environments."},
 {intent:"experience",terms:["experience","work history","career history","career","how many years","professional background","companies worked"],answer:"Prince has around six years of technology experience. He joined KPMG Global Services in August 2026 as a Consultant – Cloud Engineering. Before that, he worked at Birlasoft as Senior Engineer – Cloud & Infrastructure (April 2025–August 2026), and at Accenture from March 2021 to April 2025, progressing from Application Development Associate to Application Development Analyst."},
@@ -19,6 +45,8 @@ const knowledge=[
 {intent:"projects",terms:["project","projects","work example","case study","portfolio work"],answer:"The portfolio highlights enterprise cloud provisioning with Terraform and Ansible; GitLab CI/CD integrated with CyberArk, ServiceNow and IPAM; VMware-to-Azure modernisation; and Agentic DevOps concepts using Azure AI Foundry. Some are solution areas and PoC/reference architectures rather than publicly released products. The site labels illustrative scenarios accordingly."},
 {intent:"Big Four journey",terms:["big four","big 4","interview","how did prince","landed","kpmg selection","career move","interview guidance"],answer:"Prince's path to KPMG followed progressive hands-on experience: Azure and CI/CD foundations at Accenture, broader DevOps and cloud modernisation plus client-facing AI PoCs at Birlasoft, then a Cloud Engineering Consultant role at KPMG Global Services. His interview approach: know your resume deeply, explain real scenarios using challenge/action/result, practise architecture and troubleshooting, and be precise about your own contribution. For 1:1 guidance: https://topmate.io/prince_k_s"},
 {intent:"Topmate",terms:["topmate","mentoring","mentor","one to one","1:1","consultation","book a session"],answer:"You can book a 1:1 session with Prince through Topmate for interview guidance, career conversations or technical mentoring: https://topmate.io/prince_k_s"},
+{intent:"architecture portfolio",terms:["architecture portfolio","architecture diagrams","azure architecture","landing zone","migration architecture"],answer:"The Architecture Portfolio presents four conceptual reference designs: enterprise Azure platform, VMware-to-Azure modernisation, governed enterprise DevOps, and an Agentic DevOps control plane. They are reference patterns, not claims of customer production deployments."},
+{intent:"career impact",terms:["career impact","achievements","contributions","impact highlights"],answer:"The profile highlights qualitative contributions across end-to-end Azure engineering, VMware-to-Azure modernisation, integrated DevOps workflows and practical AI-assisted engineering PoCs. It avoids unverified metrics and confidential client details."},
 {intent:"articles",terms:["blog","blogs","article","articles","tech journal","tech updates","write up"],answer:"The Tech Journal currently features 'Agentic Platform Engineering Across Hybrid & Multi-Cloud'. Upcoming planned topics include an Agentic DevOps pipeline with Microsoft Foundry and governed Terraform delivery. Open the Tech Journal section on this site to read the published article."},
 {intent:"interests",terms:["hobby","hobbies","interest","interests","outside work"],answer:"The public profile focuses on professional interests rather than personal leisure hobbies: learning cloud and AI engineering, building practical PoCs, writing technical notes, knowledge sharing and mentoring/interview preparation."},
 {intent:"contact",terms:["contact","email","phone","reach","linkedin","github","how to connect"],answer:"You can reach Prince at aprincekumarb@gmail.com. LinkedIn: https://www.linkedin.com/in/princecs. GitHub: https://github.com/sudo-princekumar. Topmate: https://topmate.io/prince_k_s."},
