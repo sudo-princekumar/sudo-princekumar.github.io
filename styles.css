@@ -16,3 +16,11 @@
 .ecosystem-node{position:absolute;z-index:1;min-width:75px;padding:9px 10px;border:1px solid #88a7d355;border-radius:9px;background:#182b43;color:#d7e5f7;font:600 9px var(--display);cursor:pointer;box-shadow:0 7px 20px #0005}.ecosystem-node.active{border-color:var(--cyan);background:#1c4050;color:#baf7f0;box-shadow:0 0 0 3px #82e6e418}.ecosystem-center{left:50%;top:50%;transform:translate(-50%,-50%);min-width:112px;line-height:1.6}.node-cloud{left:7%;top:12%}.node-delivery{right:7%;top:12%}.node-iac{left:7%;bottom:12%}.node-security{right:7%;bottom:12%}.node-ops{left:50%;top:5%;transform:translateX(-50%)}.node-ai{left:50%;bottom:5%;transform:translateX(-50%)}
 .ecosystem-detail{padding:12px 14px;border:1px solid #8da5c52b;border-radius:9px;background:#ffffff05}.ecosystem-detail b{font:600 11px var(--display);color:var(--cyan)}.ecosystem-detail p{font-size:9px;line-height:1.75;color:#9eafc6;margin:5px 0 0}
 @media(max-width:800px){.lab-grid{grid-template-columns:1fr}.lab-card{padding:19px}}@media(max-width:560px){.lab-card{padding:16px}.lab-card-heading h3{font-size:15px}.architecture-tabs button,.skill-filters button{padding:7px 8px;font-size:8px}.ecosystem-map{height:190px}.ecosystem-node{min-width:67px;padding:8px 7px;font-size:8px}.ecosystem-center{min-width:100px}}
+
+/* Audience-specific contact pathways */
+.audience-paths{display:grid;gap:9px;margin:23px 0 7px}
+.audience-paths a{display:grid;grid-template-columns:28px 1fr;gap:2px 10px;padding:12px 13px;border:1px solid var(--line);border-radius:9px;background:#ffffff05;transition:border-color .2s,transform .2s}
+.audience-paths a:hover{border-color:#82e6e477;transform:translateX(3px)}
+.audience-paths a>span{grid-row:span 2;color:var(--cyan);font:700 10px var(--display)}
+.audience-paths b{font:600 11px var(--display);color:#e0ebfa}
+.audience-paths small{font-size:9px;color:#91a5bf}
