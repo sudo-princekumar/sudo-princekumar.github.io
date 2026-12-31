@@ -4,31 +4,6 @@ function closeMenu(){nav?.classList.remove("open");menuButton?.setAttribute("ari
 menuButton?.addEventListener("click",()=>{const open=!nav.classList.contains("open");nav.classList.toggle("open",open);menuButton.setAttribute("aria-expanded",String(open));});
 nav?.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
 
-const journalSearch=document.getElementById("journal-search");
-const journalCards=[...document.querySelectorAll("[data-journal-card]")];
-const journalFilters=[...document.querySelectorAll("[data-journal-filter]")];
-const journalEmpty=document.getElementById("journal-empty");
-let activeJournalCategory="all";
-function filterJournal(){
-  const query=(journalSearch?.value||"").toLowerCase().trim();
-  let visible=0;
-  journalCards.forEach(card=>{
-    const categories=(card.dataset.category||"").split(/\s+/);
-    const haystack=((card.dataset.search||"")+" "+card.textContent).toLowerCase();
-    const matchesCategory=activeJournalCategory==="all"||categories.includes(activeJournalCategory);
-    const matchesQuery=!query||haystack.includes(query);
-    card.hidden=!(matchesCategory&&matchesQuery);
-    if(!card.hidden)visible++;
-  });
-  if(journalEmpty)journalEmpty.hidden=visible>0;
-}
-journalSearch?.addEventListener("input",filterJournal);
-journalFilters.forEach(button=>button.addEventListener("click",()=>{
-  activeJournalCategory=button.dataset.journalFilter;
-  journalFilters.forEach(item=>{const selected=item===button;item.classList.toggle("active",selected);item.setAttribute("aria-pressed",String(selected));});
-  filterJournal();
-}));
-
 const knowledge=[
 {intent:"current role",terms:["kpmg","current role","current company","current job","present role","what does prince do"],answer:"Prince joined KPMG Global Services in August 2026 as a Consultant in Cloud Engineering. His current focus is leading end-to-end Azure engineering across infrastructure and platform capabilities, including architecture, networking, identity, security, governance, automation and operational readiness. His wider professional background includes Azure, AWS, Google Cloud and on-premises environments."},
 {intent:"experience",terms:["experience","work history","career history","career","how many years","professional background","companies worked"],answer:"Prince has around six years of technology experience. He joined KPMG Global Services in August 2026 as a Consultant – Cloud Engineering. Before that, he worked at Birlasoft as Senior Engineer – Cloud & Infrastructure (April 2025–August 2026), and at Accenture from March 2021 to April 2025, progressing from Application Development Associate to Application Development Analyst."},
