@@ -13,7 +13,7 @@ function filterJournal(){
   const query=(journalSearch?.value||"").toLowerCase().trim();
   let visible=0;
   journalCards.forEach(card=>{
-    const categories=(card.dataset.category||"").split(/\\s+/);
+    const categories=(card.dataset.category||"").split(/\s+/);
     const haystack=((card.dataset.search||"")+" "+card.textContent).toLowerCase();
     const matchesCategory=activeJournalCategory==="all"||categories.includes(activeJournalCategory);
     const matchesQuery=!query||haystack.includes(query);
