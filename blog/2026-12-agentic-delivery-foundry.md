@@ -1,3 +1,7 @@
+---
+title: "From CI/CD to Agentic Delivery: Managing a Cloud Pipeline with Microsoft Foundry"
+---
+
 # From CI/CD to Agentic Delivery: Managing a Cloud Pipeline with Microsoft Foundry
 
 **December 2026 · Prince Kumar · Agentic DevOps / Azure Engineering**
