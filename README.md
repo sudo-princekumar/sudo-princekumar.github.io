@@ -1,18 +1,25 @@
 # Prince Kumar — Personal Portfolio
 
-Responsive dark-themed portfolio built with HTML, CSS and vanilla JavaScript.
+Static portfolio hosted on GitHub Pages: https://sudo-princekumar.github.io/
+
+## Files
+- `index.html` — portfolio content and structured metadata
+- `styles.css` — responsive visual system, accessibility and print styles
+- `script.js` — mobile navigation and local FAQ portfolio assistant
+- `assets/164114.jpg` — profile photograph
+- `assets/prince-kumar-resume.pdf` — resume download (upload this file to enable the download)
+- `assets/favicon.svg` — PK favicon
+- `blog/` — published technical articles
+
+## Resume upload
+Upload the final PDF to exactly:
+
+`assets/prince-kumar-resume.pdf`
+
+Keep this exact filename and path. The homepage already links to it.
+
+## Chat assistant
+The portfolio assistant is a local, rule-based FAQ. It does not call an external AI service, Azure AI Foundry, or any model API. Unknown questions direct visitors to Prince's individual contact channels. Do not add API keys to client-side files.
 
 ## Publish with GitHub Pages
-1. Open repository Settings → Pages.
-2. Under Build and deployment, choose Deploy from a branch.
-3. Select branch main and folder /(root), then Save.
-4. Wait for GitHub Pages to finish deploying.
-
-Website: https://sudo-princekumar.github.io/
-
-## Before sharing
-- Replace the LinkedIn placeholder in index.html with your actual profile URL.
-- Review the experience and project descriptions.
-- Add a public contact email if you want visitors to reach you directly.
-
-The project cards are solution areas/concepts, not claims of publicly released products. This is a static website and does not include server-side form handling.
+Repository Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
