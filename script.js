@@ -5,7 +5,7 @@ menuButton?.addEventListener("click",()=>{const open=!nav.classList.contains("op
 nav?.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
 
 const journalSearch=document.getElementById("journal-search");
-const journalCards=[...document.querySelectorAll("#journal-results [data-journal-card]")];
+const journalCards=[...document.querySelectorAll("[data-journal-card]")];
 const journalFilters=[...document.querySelectorAll("[data-journal-filter]")];
 const journalEmpty=document.getElementById("journal-empty");
 let activeJournalCategory="all";
