@@ -6,3 +6,62 @@
 .audience-paths a>span{grid-row:span 2;color:var(--cyan);font:700 10px var(--display)}
 .audience-paths b{font:600 11px var(--display);color:#e0ebfa}
 .audience-paths small{font-size:9px;color:#91a5bf}
+
+/* Architecture portfolio and qualitative career impact */
+.impact-panel{margin-top:34px;padding:25px;border:1px solid #90a9d332;border-radius:13px;background:linear-gradient(145deg,#111f33,#0d1727)}
+.impact-intro>small,.journal-featured-label,.journal-related small{font:700 8px var(--display);letter-spacing:1.5px;color:var(--cyan)}
+.impact-intro h3{font:600 21px var(--display);margin:9px 0}
+.impact-intro p{max-width:760px;color:#9eafc6;font-size:11px;line-height:1.8;margin:0}
+.impact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:20px}
+.impact-grid article{padding:16px;border:1px solid var(--line);border-radius:10px;background:#ffffff04}
+.impact-grid article>span{font:700 9px var(--display);color:var(--cyan)}
+.impact-grid h4{font:600 13px var(--display);margin:10px 0 7px}
+.impact-grid p{font-size:10px;line-height:1.8;color:#9eafc6;margin:0}
+.section-architecture{background:linear-gradient(180deg,#0b1422,#101b2b);border-block:1px solid var(--line)}
+.architecture-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.architecture-card{padding:23px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,#142238,#0d1727)}
+.architecture-card-head{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.architecture-card-head small,.arch-status{font:700 8px var(--display);letter-spacing:1.2px;color:var(--cyan)}
+.architecture-card-head>span{font:700 8px var(--display);color:#aab9d0;border:1px solid var(--line);padding:5px 8px;border-radius:20px}
+.architecture-card h3{font:600 19px var(--display);margin:15px 0 7px}
+.architecture-card>p{font-size:11px;line-height:1.8;color:#9eafc6;min-height:40px}
+.arch-diagram{display:flex;flex-direction:column;align-items:stretch;gap:5px;margin:18px 0;padding:15px;border:1px solid #91a9d326;border-radius:10px;background:#0a1423}
+.arch-node{padding:9px 7px;text-align:center;border:1px solid #8ca8d344;border-radius:7px;background:#172943;color:#dce8f8;font-size:9px;line-height:1.55}
+.arch-node.arch-top{border-color:#79dce077;background:#173342}
+.arch-node.arch-control{border-color:#a18aff66;background:#242342}
+.arch-node.arch-hub{border-color:#79dce088;background:#17313a}
+.arch-connector{text-align:center;color:var(--cyan);font-size:13px;line-height:1}
+.arch-spokes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.arch-foot{text-align:center;padding-top:7px;color:#8fa5c2;font-size:8px;letter-spacing:.4px}
+.architecture-card ul{padding-left:17px;color:#a5b5ca;font-size:10px;line-height:1.8}
+.architecture-card li{padding:2px 0}
+.arch-status{display:block;margin-top:14px;color:#91a6c4}
+.journal-featured-label{display:flex;justify-content:space-between;margin:0 0 10px}
+.journal-featured{margin-bottom:25px}
+.journal-meta{display:flex;flex-wrap:wrap;gap:7px 13px;align-items:center}
+.journal-meta small,.journal-meta span{font:700 8px var(--display);letter-spacing:1px;color:var(--cyan)}
+.journal-meta span{color:#8fa3bf}
+.journal-tools{padding:18px;border:1px solid var(--line);border-radius:12px;background:#101b2c;margin:22px 0 13px}
+.journal-tools>label{display:block;font:600 11px var(--display);margin-bottom:8px;color:#dce8f8}
+.journal-tools input{width:100%;padding:12px 13px;border:1px solid #8299c15c;border-radius:8px;background:#0b1525;color:#eaf1ff;font:11px var(--body)}
+.journal-filters{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.journal-filters button{padding:7px 11px;border:1px solid #8fa8d63b;border-radius:20px;background:#15233a;color:#c5d3e8;font-size:9px;cursor:pointer}
+.journal-filters button.active{border-color:#79dce088;background:#183340;color:#9ce8e3}
+.journal-results{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.journal-list-card{padding:20px;border:1px solid var(--line);border-radius:11px;background:#111d2f}
+.journal-list-top{display:flex;justify-content:space-between;gap:8px;color:var(--cyan);font:700 8px var(--display);letter-spacing:1px}
+.journal-list-card h3{font:600 16px/1.4 var(--display);margin:13px 0 8px}
+.journal-list-card p{font-size:10px;line-height:1.8;color:#9eafc6;min-height:55px}
+.journal-tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.journal-tags span{padding:5px 8px;border:1px solid var(--line);border-radius:20px;color:#a9bad0;font-size:8px}
+.journal-list-card>a,.journal-status{font-size:10px;color:var(--cyan)}
+.journal-status{color:#8d9fba}
+.journal-planned{border-style:dashed}
+.journal-empty{padding:18px;text-align:center;color:#9eafc6;font-size:11px}
+.journal-related{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px;padding:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.journal-related>div{margin-right:auto}
+.journal-related h3{font:600 14px var(--display);margin:6px 0 0}
+.journal-related>a{font-size:10px;color:#a9c4e4}
+@media(max-width:1050px){.impact-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:800px){.architecture-grid{grid-template-columns:1fr}.architecture-card>p{min-height:0}}
+@media(max-width:560px){.impact-grid,.journal-results{grid-template-columns:1fr}.arch-spokes{grid-template-columns:repeat(2,minmax(0,1fr))}.journal-related{align-items:flex-start;flex-direction:column}.journal-related>div{margin-right:0}}
